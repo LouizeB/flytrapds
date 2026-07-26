@@ -44,8 +44,8 @@
     "test:coverage": "vitest run --coverage"
   },
   "peerDependencies": {
-    "react": "^19.0.0",
-    "react-dom": "^19.0.0"
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
   },
   "dependencies": {
     "@louizeb/flytrap-tokens": "workspace:*",
@@ -67,7 +67,7 @@
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "cmdk": "^1.1.1",
-    "lucide-react": "^1.25.0",
+    "lucide-react": "^1.27.0",
     "recharts": "^3.9.2",
     "tailwind-merge": "^3.3.0"
   },
@@ -81,8 +81,8 @@
     "@vitest/coverage-v8": "^4.1.10",
     "eslint": "^10.7.0",
     "jsdom": "^29.1.1",
-    "react": "^19.0.0",
-    "react-dom": "^19.0.0",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
     "typescript": "^7.0.2",
     "vitest": "^4.1.10",
     "vitest-axe": "^0.1.0"
