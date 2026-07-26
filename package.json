@@ -29,7 +29,7 @@
   "devDependencies": {
     "@axe-core/playwright": "^4.12.1",
     "@changesets/cli": "^2.31.0",
-    "@playwright/test": "^1.61.1",
+    "@playwright/test": "^1.62.0",
     "turbo": "^2.10.5"
   },
   "dependencies": {
